@@ -2,7 +2,7 @@
 
 **Software Engineer · Web and mobile, front end to back end**
 
-I'm a software engineer in Saudi Arabia. I build websites, web platforms and mobile apps for businesses, and I usually stay with a project from the first screen until it's live.
+I'm a software engineer who builds websites, web platforms and mobile apps for businesses, and I usually stay with a project from the first screen until it's live.
 
 Most of what I ship has to work in Arabic and English at the same time, so I plan for right-to-left from day one instead of patching it in at the end.
 
